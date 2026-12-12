@@ -1,0 +1,50 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\New folder (6)\\Project name StudentManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B86369C0-5318-44E4-99B1-1196AD19271D}|Project name StudentManagement\\Project name StudentManagement.vcxproj|C:\\Users\\DELL\\Desktop\\third_party\\sqlite3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B86369C0-5318-44E4-99B1-1196AD19271D}|Project name StudentManagement\\Project name StudentManagement.vcxproj|C:\\Users\\DELL\\Desktop\\src\\Database.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Database.cpp",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\src\\Database.cpp",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\src\\Database.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-11T23:31:45.519Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "sqlite3.c",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\third_party\\sqlite3.c",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\third_party\\sqlite3.c",
+              "ViewState": "AgIAABoBAAAAAAAAAAAqwCgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-11T23:03:28.601Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

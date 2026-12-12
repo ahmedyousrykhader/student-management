@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="C:/Users/DELL/Desktop/src/Database.cpp" />
+    <File Path="C:/Users/DELL/Desktop/src/Database.h" />
+    <File Path="C:/Users/DELL/Desktop/src/main.cpp" />
+    <File Path="C:/Users/DELL/Desktop/src/Student.h" />
+    <File Path="C:/Users/DELL/Desktop/third_party/sqlite3.c" />
+  </Folder>
+  <Project Path="Project name StudentManagement/Project name StudentManagement.vcxproj" />
+</Solution>
