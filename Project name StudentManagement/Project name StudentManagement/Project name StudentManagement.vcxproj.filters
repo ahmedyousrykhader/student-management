@@ -20,13 +20,13 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="C:\Users\DELL\Desktop\src\main.cpp">
+    <ClCompile Include="..\..\student-management\src\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\DELL\Desktop\third_party\sqlite3.c">
+    <ClCompile Include="..\..\student-management\src\Database.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\DELL\Desktop\src\Database.cpp">
+    <ClCompile Include="..\..\student-management\third_party\sqlite3.c">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

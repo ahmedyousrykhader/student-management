@@ -111,7 +111,7 @@
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
       <LanguageStandard>stdcpp20</LanguageStandard>
-      <AdditionalIncludeDirectories>D:\New folder (6)\student-management\third_party;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>D:\student-management\student-management\third_party;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -143,9 +143,9 @@
     <ClInclude Include="C:\Users\DELL\Desktop\src\Database.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="C:\Users\DELL\Desktop\src\Database.cpp" />
-    <ClCompile Include="C:\Users\DELL\Desktop\src\main.cpp" />
-    <ClCompile Include="C:\Users\DELL\Desktop\third_party\sqlite3.c" />
+    <ClCompile Include="..\..\student-management\src\Database.cpp" />
+    <ClCompile Include="..\..\student-management\src\main.cpp" />
+    <ClCompile Include="..\..\student-management\third_party\sqlite3.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
